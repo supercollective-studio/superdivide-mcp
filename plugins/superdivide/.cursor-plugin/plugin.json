@@ -1,0 +1,21 @@
+{
+  "name": "superdivide",
+  "version": "1.0.0",
+  "description": "Split bills and receipts, then calculate who owes whom across shared expenses.",
+  "author": {
+    "name": "SuperCollective",
+    "email": "support@supercollective.studio"
+  },
+  "homepage": "https://superdivide.com",
+  "repository": "https://github.com/supercollective-studio/superdivide-mcp/tree/main/plugins/superdivide",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "expense splitting",
+    "shared expenses",
+    "receipts",
+    "group travel"
+  ],
+  "displayName": "SuperDivide",
+  "logo": "assets/logo.png"
+}

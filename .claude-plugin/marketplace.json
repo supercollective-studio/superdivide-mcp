@@ -1,0 +1,17 @@
+{
+  "name": "superdivide",
+  "owner": {
+    "name": "SuperCollective",
+    "email": "support@supercollective.studio"
+  },
+  "metadata": {
+    "description": "SuperDivide expense splitting tools for agents"
+  },
+  "plugins": [
+    {
+      "name": "superdivide",
+      "source": "./plugins/superdivide",
+      "description": "Split bills and receipts, then calculate who owes whom across shared expenses."
+    }
+  ]
+}
