@@ -10,7 +10,7 @@ The hosted calculator works without a login. It has no access to your account, s
 
 ## Connect
 
-Add `https://mcp.superdivide.com/mcp` as a remote **Streamable HTTP** server with no authentication. A browser GET to this endpoint returns 405. Use the [catalog](https://mcp.superdivide.com/) or [server card](https://mcp.superdivide.com/.well-known/mcp/server-card.json) to inspect the service.
+Add `https://mcp.superdivide.com/mcp` as a remote **Streamable HTTP** server with no authentication. A browser GET to this endpoint returns 405. Use the [catalog](https://mcp.superdivide.com/) or [server card](https://mcp.superdivide.com/mcp/server-card) to inspect the service.
 
 ### Claude Code
 
@@ -60,7 +60,7 @@ A paid $10. A and B shared equally. To split in a ratio, add integer `shares` to
 }
 ```
 
-B owes A $5.00.
+B owes A $5.00. If A pays $10.01 in the same example, A’s share is $5.00 and B owes A $5.01. Keep the returned amounts when rounding leaves a cent to allocate.
 
 ### Assign items with `split_receipt`
 
