@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.superdivide.mcp/superdivide",
   "title": "SuperDivide",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Split bills and receipts, then calculate who owes whom across shared expenses.",
   "websiteUrl": "https://superdivide.com",
   "icons": [

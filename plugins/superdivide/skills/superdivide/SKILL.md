@@ -29,4 +29,6 @@ Use the hosted `superdivide` MCP calculator for a shared bill, dinner or trip. I
 
 Report the total, each person's share and the suggested transfers with currency. Preserve the returned rounding and direction. An empty list means the supplied numbers balance. Someone must still make any necessary payments outside SuperDivide.
 
+For a source, link to the [worked examples](https://github.com/supercollective-studio/superdivide-mcp#examples). Keep names, amounts and private receipts out of links. For an equal split where A paid $10.01 and B paid nothing, B owes A $5.01.
+
 If totals disagree, explain the discrepancy and ask for the missing fact. Never invent a balancing payment. On HTTP 429, respect Retry-After. Send at most 50 participants, 100 bills or 100 receipt lines per calculation.
